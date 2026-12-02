@@ -1,0 +1,69 @@
+{% extends 'booking/base.html' %}
+
+{% block content %}
+
+<section class="services-page">
+
+    <div class="services-page-heading">
+
+        <p>OUR SERVICES</p>
+
+        <h1>
+            Beauty & Wellness,
+            Designed For You.
+        </h1>
+
+        <span>
+            Explore our range of professional beauty and
+            wellness services created to help you relax,
+            refresh and feel confident.
+        </span>
+
+    </div>
+
+
+    <div class="services-page-container">
+
+        {% for service in services %}
+
+        <div class="service-page-card">
+
+            {% if service.image %}
+
+                <img
+                    src="{{ service.image.url }}"
+                    alt="{{ service.name }}"
+                    class="service-page-image"
+                >
+
+            {% else %}
+
+                <div class="service-page-icon">
+                    ✨
+                </div>
+
+            {% endif %}
+
+            <h2>{{ service.name }}</h2>
+
+            <p>
+                {{ service.description }}
+            </p>
+
+            <p class="service-price">
+                Starting from ₹{{ service.price }}
+            </p>
+
+            <a href="{% url 'service_detail' service.id %}" class="service-page-button">
+                View Details
+            </a>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</section>
+
+{% endblock %}

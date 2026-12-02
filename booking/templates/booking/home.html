@@ -1,0 +1,449 @@
+{% extends 'booking/base.html' %}
+
+{% block content %}
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <p class="small-heading">
+            BEAUTY • WELLNESS • CARE
+        </p>
+
+        <h1>
+            Feel Beautiful.<br>
+            Feel Confident.
+        </h1>
+
+        <p>
+            Discover personalized beauty and wellness services
+            designed to help you look and feel your best.
+        </p>
+
+        <a href="{% url 'booking' %}" class="hero-button">
+            Book Your Appointment
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="services-preview">
+
+    <div class="section-heading">
+
+        <p>WHAT WE OFFER</p>
+
+        <h2>Our Services</h2>
+
+        <span>
+            Professional beauty and wellness treatments
+            designed for you.
+        </span>
+
+    </div>
+
+
+    <div class="service-container">
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                ✨
+            </div>
+
+            <h3>Hair Care</h3>
+
+            <p>
+                Professional hair styling, cutting,
+                coloring and nourishing treatments.
+            </p>
+
+            <a href="{% url 'services' %}">Explore Service</a>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                🌸
+            </div>
+
+            <h3>Skin Care</h3>
+
+            <p>
+                Relaxing facials and personalized
+                skincare treatments.
+            </p>
+
+            <a href="{% url 'services' %}">Explore Service</a>
+
+        </div>
+
+
+        <div class="service-card">
+
+            <div class="service-icon">
+                💆
+            </div>
+
+            <h3>Spa & Wellness</h3>
+
+            <p>
+                Rejuvenating spa treatments designed
+                to refresh your body and mind.
+            </p>
+
+            <a href="{% url 'services' %}">Explore Service</a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="about-section">
+
+    <div class="about-content">
+
+        <p class="about-label">
+            ABOUT GLOWCARE
+        </p>
+
+        <h2>
+            Beauty care designed around you.
+        </h2>
+
+        <p>
+            At GlowCare, we believe beauty and wellness are
+            not just about appearance. They are about feeling
+            confident, relaxed and comfortable in your own skin.
+        </p>
+
+        <p>
+            Our experienced professionals provide personalized
+            treatments using quality products and modern techniques
+            in a calm and welcoming environment.
+        </p>
+
+        <a href="{% url 'about' %}" class="about-button">
+            Learn More
+        </a>
+
+    </div>
+
+
+    <div class="about-box">
+
+        <div class="about-stat">
+
+            <h3>5+</h3>
+
+            <p>Years Experience</p>
+
+        </div>
+
+
+        <div class="about-stat">
+
+            <h3>1000+</h3>
+
+            <p>Happy Clients</p>
+
+        </div>
+
+
+        <div class="about-stat">
+
+            <h3>15+</h3>
+
+            <p>Beauty Services</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="features-section">
+
+    <div class="section-heading">
+
+        <p>WHY GLOWCARE</p>
+
+        <h2>Care that makes a difference.</h2>
+
+        <span>
+            Everything we do is focused on giving you
+            a comfortable and personalized experience.
+        </span>
+
+    </div>
+
+
+    <div class="features-container">
+
+        <div class="feature-card">
+
+            <div class="feature-icon">✨</div>
+
+            <h3>Professional Experts</h3>
+
+            <p>
+                Our trained professionals are dedicated
+                to providing high-quality beauty services.
+            </p>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">🌿</div>
+
+            <h3>Quality Products</h3>
+
+            <p>
+                We use carefully selected products designed
+                to provide safe and effective care.
+            </p>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">💖</div>
+
+            <h3>Personalized Care</h3>
+
+            <p>
+                Every customer receives treatments based
+                on their individual needs and preferences.
+            </p>
+
+        </div>
+
+
+        <div class="feature-card">
+
+            <div class="feature-icon">🕒</div>
+
+            <h3>Easy Booking</h3>
+
+            <p>
+                Book your preferred service and appointment
+                time quickly and conveniently.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="booking-cta">
+
+    <div class="cta-content">
+
+        <p class="cta-label">
+            READY TO GLOW?
+        </p>
+
+        <h2>
+            Your self-care moment starts here.
+        </h2>
+
+        <p>
+            Choose your favorite service and book an
+            appointment with GlowCare today.
+        </p>
+
+        <a href="#" class="cta-button">
+            Book Your Appointment
+        </a>
+
+    </div>
+
+</section>
+
+
+<section class="testimonials-section">
+
+    <div class="section-heading">
+
+        <p>CLIENT LOVE</p>
+
+        <h2>What our clients say.</h2>
+
+        <span>
+            A few words from people who have experienced
+            the GlowCare difference.
+        </span>
+
+    </div>
+
+
+    <div class="testimonial-container">
+
+        <div class="testimonial-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "The staff were incredibly friendly and
+                professional. I loved the experience and
+                will definitely come back."
+            </p>
+
+            <h3>Priya</h3>
+
+            <span>Hair Care Client</span>
+
+        </div>
+
+
+        <div class="testimonial-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "GlowCare has such a relaxing atmosphere.
+                My skincare treatment was amazing and
+                my skin felt wonderful afterwards."
+            </p>
+
+            <h3>Ananya</h3>
+
+            <span>Skin Care Client</span>
+
+        </div>
+
+
+        <div class="testimonial-card">
+
+            <div class="stars">
+                ★★★★★
+            </div>
+
+            <p>
+                "Booking was simple and the service was
+                excellent. The entire experience felt
+                comfortable and personalized."
+            </p>
+
+            <h3>Rahul</h3>
+
+            <span>Spa Client</span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="contact-section">
+
+    <div class="contact-info">
+
+        <p class="contact-label">
+            GET IN TOUCH
+        </p>
+
+        <h2>
+            Let's take care of you.
+        </h2>
+
+        <p>
+            Have a question or want to know more about our
+            services? We'd love to hear from you.
+        </p>
+
+        <div class="contact-details">
+
+            <div>
+
+                <strong>📍 Location</strong>
+
+                <p>
+                    Visakhapatnam, Andhra Pradesh
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <strong>📞 Phone</strong>
+
+                <p>
+                    +91 98765 43210
+                </p>
+
+            </div>
+
+
+            <div>
+
+                <strong>✉ Email</strong>
+
+                <p>
+                    hello@glowcare.com
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="contact-form">
+
+        <h3>
+            Send us a message
+        </h3>
+
+        <form>
+
+            <input
+                type="text"
+                placeholder="Your Name"
+            >
+
+            <input
+                type="email"
+                placeholder="Your Email"
+            >
+
+            <input
+                type="text"
+                placeholder="Subject"
+            >
+
+            <textarea
+                rows="5"
+                placeholder="Your Message"
+            ></textarea>
+
+            <button type="submit">
+                Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+{% endblock %}

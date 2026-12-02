@@ -1,0 +1,63 @@
+{% extends 'booking/base.html' %}
+
+{% block content %}
+
+<section class="service-detail">
+
+    <div class="service-detail-container">
+
+        <div class="service-detail-content">
+
+            <p class="detail-label">
+                GLOWCARE SERVICE
+            </p>
+
+            <h1>
+                {{ service.name }}
+            </h1>
+
+            <p class="detail-description">
+                {{ service.description }}
+            </p>
+
+            <div class="detail-info">
+
+                <div>
+                    <strong>Duration</strong>
+                    <p>{{ service.duration }} Minutes</p>
+                </div>
+
+                <div>
+                    <strong>Starting Price</strong>
+                    <p>₹{{ service.price }}</p>
+                </div>
+
+            </div>
+
+            <h2>
+                What We Offer
+            </h2>
+
+            <ul>
+
+                <li>Professional quality service</li>
+
+                <li>Personalized treatment</li>
+
+                <li>Premium care</li>
+
+                <li>Relaxing experience</li>
+
+            </ul>
+
+            <a href="{% url 'booking' %}?service={{service.id}}" class="detail-button">
+                Book This Service
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+{% endblock %}
